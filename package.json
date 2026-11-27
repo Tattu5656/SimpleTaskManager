@@ -1,0 +1,15 @@
+{
+  "name": "SimpleTaskManager",
+  "version": "1.0.0",
+  "description": "TODOリスト管理",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "5.13.0",
+    "prisma": "5.13.0",
+    "pug": "3.0.3"
+  }
+}
