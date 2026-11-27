@@ -14,7 +14,7 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
-      POSTGRES_DB: nn_chat
+      POSTGRES_DB:
       TZ: "Asia/Tokyo"
     volumes:
       - ./SimpleTaskManager-db:/var/lib/postgresql/data
